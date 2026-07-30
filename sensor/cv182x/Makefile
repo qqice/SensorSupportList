@@ -300,6 +300,9 @@ sony_imx307_slave:
 sony_imx307_2L:
 	$(call MAKE_SENSOR, ${@})
 
+sony_imx219:
+	$(call MAKE_SENSOR, ${@})
+
 sony_imx327:
 	$(call MAKE_SENSOR, ${@})
 

@@ -91,6 +91,7 @@ sensor-$(CONFIG_SENSOR_SOI_K306)             += soi_k306
 sensor-$(CONFIG_SENSOR_SONY_IMX307)          += sony_imx307
 sensor-$(CONFIG_SENSOR_SONY_IMX307_SLAVE)    += sony_imx307_slave
 sensor-$(CONFIG_SENSOR_SONY_IMX307_2L)       += sony_imx307_2L
+sensor-$(CONFIG_SENSOR_SONY_IMX219)          += sony_imx219
 sensor-$(CONFIG_SENSOR_SONY_IMX327)          += sony_imx327
 sensor-$(CONFIG_SENSOR_SONY_IMX327_SLAVE)    += sony_imx327_slave
 sensor-$(CONFIG_SENSOR_SONY_IMX327_2L)       += sony_imx327_2L
